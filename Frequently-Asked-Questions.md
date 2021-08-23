@@ -1,6 +1,7 @@
 ## Why is my gun jamming at 100%?
 Your parts conditions are probably not in good shape. Check the description for anything like this:
 ![](https://media.discordapp.net/attachments/789349164374163496/874889679009366046/unknown.png)
+
 Or view details and check your parts condition manually.
 Any part that is below 80%, or has red text on the weapon, means the weapon can malfunction. The exception is barrels, which only cause reduced damage.
 
